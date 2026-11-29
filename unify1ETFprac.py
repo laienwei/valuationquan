@@ -8,7 +8,7 @@
 import openpyxl
 import xlrd
 from openpyxl.styles import Font,Alignment
-datelai='2026-10-29'
+datelai='2026-11-27'
 a=[]
 b=[]
 c=[]
